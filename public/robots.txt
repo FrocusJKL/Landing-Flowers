@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://floristeria-demo.example/sitemap.xml
